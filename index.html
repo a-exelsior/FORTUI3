@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<style>
+    @import url(https://db.onlinewebfonts.com/c/ce366fe567377fc5597ebfa52b38073f?family=Burbank+Big+Regular+Bold);
+@import url(https://db.onlinewebfonts.com/c/e6ef295909045a8fb440d1b5f073ed4e?family=Burbank+Small+Bold);
+@import url(https://db.onlinewebfonts.com/c/9f62e2b9b9235acb5512c7f03cf0f792?family=Burbank+Small+Black);
+
+:root {
+  font-size: 0.5px;
+}
+
+*, *:before, *:after {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  flex-grow: 0;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  width: 100%;
+  background: black;
+  display: flex;
+  justify-content: center;
+}
+
+.wrapper {
+  background: linear-gradient(to bottom, #030835 30%, #023881);
+  width: 1920em;
+  height: 1080em;
+  display: flex;
+  flex-direction: column;
+  d-background: url(https://static1.thegamerimages.com/wordpress/wp-content/uploads/wm/2024/01/fortnite-by-epic-discovery-row.jpg) center top / cover;
+  d-background: url(https://preview.redd.it/whats-aura-item-in-the-new-locker-ui-v0-7mkqcpf8784c1.png?auto=webp&s=ea1b699541ea393380450ecd87f5567ed6b01bfb) center top / cover;
+  d-background: url(https://preview.redd.it/stw-has-the-most-playtime-i-have-ever-played-ever-since-i-v0-ooj78vrld89c1.png?width=1080&crop=smart&auto=webp&s=55d85dfe46188b82f3506e5d7bb933a1ca52fbf5) center top / cover;
+}
+
+.nav {
+  height: 64rem;
+  margin: 24rem 64rem 24rem 64rem;
+  padding: 8rem 16rem;
+  display: flex;
+}
+.nav > .navtab {
+  font-size: 24rem;
+  font-family: "Burbank Small Black";
+  color: #ffffffdd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8rem;
+  padding: 0 16rem;
+  border-radius: 12rem;
+  transition: box-shadow 150ms ease, background 150ms ease, color 150ms ease;
+  box-shadow:
+    0 0 0rem 0 #ffffff00, /* glow */
+    inset 0 0 0 0rem #ffffff88, /* border */
+    inset 0 0 0 0rem #ffffff00; /* inner outline */
+}
+.nav > .navtab:hover {
+  color: white;
+  box-shadow:
+    0 0 6rem 0 #ffffff44, /* glow */
+    inset 0 0 0 4rem #ffffff, /* border */
+    inset 0 0 0 8rem #ffffff44; /* inner outline */
+}
+.nav > .navtab > span {
+  padding-top: 4rem;
+}
+.nav > .navtab.active {
+  color: black;
+  background: #ffffffdd;
+  box-shadow:
+    0 0 0rem 0 #ffffff00, /* glow */
+    inset 0 0 0 0rem #ffffff88, /* border */
+    inset 0 0 0 0rem #ffffff00; /* inner outline */
+}
+.navtab > svg {
+  width: 26rem;
+  height: 26rem;
+}
+
+
+.content {
+  margin-top: -8rem;
+  flex-grow: 1;
+  width: 100%;
+}
+
+.maingrid {
+  position: relative;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 64rem;
+}
+.maingrid > .discovermore {
+  position: absolute;
+  inset: auto 0 0 0;
+  text-align: center;
+  padding-top: 20rem;
+  font-size: 32rem;
+  font-family: "Burbank Small Bold";
+  color: white;
+  height: 96rem;
+}
+.maingrid > .discovermore > svg {
+  position: absolute;
+  inset: auto auto 0 50%;
+  transform: translateX(-50%);
+  width: 50rem;
+  height: 50rem;
+}
+.gridrow {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.rowscroller {
+  max-width: 100%;
+  display: flex;
+  
+  overflow-x: auto;
+}
+
+.modecard {
+  margin-top: 8rem;
+  padding: 16rem;
+  width: 352rem;
+  padding-top: 216rem;
+  position: relative;
+}
+.modecard > .image {
+  position: absolute;
+  inset: 16rem 16rem auto 16rem;
+  height: 200rem;
+  background: var(--image) center center / cover;
+  border-radius: 24rem;
+  box-shadow: rgba(0, 0, 0, 0.2) 0px 4em 24em 0px;
+  transition: height 150ms ease, inset 150ms ease;
+}
+.modecard:hover > .image {
+  height: 216rem;
+  inset: 8rem 16rem auto 16rem;
+}
+
+.modecard > .image:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 24rem;
+  box-shadow: 0 0 0rem 0rem #ffffff00, 0 0 0 0rem #ffffff, inset 0 0 0 0rem #ffffff00;
+  transition: inset 150ms, border-radius 150ms, box-shadow 150ms;
+}
+.modecard:hover > .image:after, .modecard.active > .image:after {
+  inset: -4rem;
+  border-radius: 28rem;
+  box-shadow: 0 0 12rem 6rem #ffffff44, 0 0 0 6rem #ffffff, inset 0 0 0 8rem #ffffff44;
+}
+.modecard > .title {
+  width: 100%;
+  font-size: 28rem;
+  font-family: "Burbank Small Bold";
+  color: white;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  padding: 16rem 16rem 8rem 16rem;
+  transition: transform 150ms ease;
+}
+
+.modecard:hover > .title {
+  transform: translateY(12rem);
+}
+</style>
+<div class="wrapper">
+  <div class="nav">
+    <div class="navtab">
+      <svg xmlns="http://www.w3.org/2000/svg" width="350" height="350" viewBox="0 0 350 350" fill="none">
+        <rect x="25" y="25" width="125" height="125" rx="14" fill="currentColor"/>
+        <rect x="200" y="25" width="125" height="125" rx="14" fill="currentColor"/>
+        <rect x="25" y="200" width="125" height="125" rx="14" fill="currentColor"/>
+        <rect x="200" y="200" width="125" height="125" rx="14" fill="currentColor"/>
+      </svg>
+    </div>
+    <div class="navtab">
+      <svg xmlns="http://www.w3.org/2000/svg" width="350" height="350" viewBox="0 0 350 350" fill="none">
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M223.116 277.341C202.955 288.59 179.726 295 155 295C77.6801 295 15 232.32 15 155C15 77.6801 77.6801 15 155 15C232.32 15 295 77.6801 295 155C295 179.73 288.588 202.962 277.336 223.125L330.879 276.678C336.345 282.144 336.345 291.007 330.879 296.474L296.458 330.9C290.993 336.367 282.131 336.367 276.666 330.9L223.116 277.341ZM235 155C235 199.183 199.183 235 155 235C110.817 235 75 199.183 75 155C75 110.817 110.817 75 155 75C199.183 75 235 110.817 235 155Z" fill="currentColor"/>
+      </svg>
+    </div>
+    <div class="navtab active"><span>PLAY</span></div>
+    <div class="navtab"><span>LOCKER</span></div>
+    <div class="navtab"><span>SHOP</span></div>
+    <div class="navtab"><span>BATTLE PASS</span></div>
+    <div class="navtab"><span>QUESTS</span></div>
+    <div class="navtab"><span>COMPETE</span></div>
+    <div class="navtab"><span>CARREER</span></div>
+    <div class="navtab">
+      <svg xmlns="http://www.w3.org/2000/svg" width="350" height="350" viewBox="0 0 350 350" fill="none">
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M175 350C271.65 350 350 271.65 350 175C350 78.3501 271.65 0 175 0C78.3501 0 0 78.3501 0 175C0 271.65 78.3501 350 175 350ZM77 105H144.699L177.5 195.995L210.301 105H278L221.766 261H133.234L77 105Z" fill="currentColor"/>
+      </svg>
+     <span>2,500</span>
+    </div>
+  </div>
+  <div class="content">
+    <div class="maingrid">
+      <div class="discovermore">
+        Discover More Experiences
+        <svg xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="64" d="M112 184l144 144 144-144"/></svg>
+      </div>
+      <div class="gridrow">
+        <div class="rowscroller">
+          <div class="modecard">
+            <div class="image" style="--image: url(https://cdn2.unrealengine.com/ch5s2-br-1920-1920x1080-10f8b8d8327d.jpg)">
+            </div>
+            <div class="title">Battle Royale</div>
+          </div>
+          <div class="modecard">
+            <div class="image" style="--image: url(https://cdn2.unrealengine.com/ch5s2-zb-1920-en-1920x1080-e0a9268711a2.jpg)">
+            </div>
+            <div class="title">Zero Build</div>
+          </div>
+          <div class="modecard">
+            <div class="image" style="--image: url(https://static-assets-prod.s3.amazonaws.com/fn/static/1p/27ranked-br-modetiles-ranked-br-1920x1080-1920x1080-e664cc196e16_s.jpg)">
+            </div>
+            <div class="title">Ranked Battle Royale</div>
+          </div>
+          <div class="modecard">
+            <div class="image" style="--image: url(https://static-assets-prod.s3.amazonaws.com/fn/static/1p/27ranked-zb-modetiles-ranked-br-1920x1080-1920x1080-d982d02f02e7_s.jpg)">
+            </div>
+            <div class="title">Ranked Zero Build</div>
+          </div>
+        </div>
+      </div>
+      <div class="gridrow">
+        <div class="rowscroller">
+          <div class="modecard">
+            <div class="image" style="--image: url(https://prod.assets.earlygamecdn.com/images/Fortnite-Midas-presents-Floor-Is-Lava_2024-03-19-132913_fnet.jpeg?transform=banner_webp)">
+            </div>
+            <div class="title">Current LTM</div>
+          </div>
+          <div class="modecard">
+            <div class="image" style="--image: url(https://cdn-0001.qstv.on.epicgames.com/RVQRIswfwuFAmoPnMz/image/landscape_comp.jpeg)">
+            </div>
+            <div class="title">Victory Cash Cup</div>
+          </div>
+          <div class="modecard">
+            <div class="image" style="--image: url(https://cdn2.unrealengine.com/teamrumble-1920-1920x1080-e3e71ed47b14.jpg)">
+            </div>
+            <div class="title">Team Rumble</div>
+          </div>
+          <div class="modecard">
+            <div class="image" style="--image: url(https://cdn2.unrealengine.com/fneco-28-00-creative-discovertiles-keyart-1920x1080-1920x1080-51c98fe78d7a.jpg)">
+            </div>
+            <div class="title">Creative</div>
+          </div>
+          <div class="modecard">
+            <div class="image" style="--image: url(https://cdn2.unrealengine.com/partyroyalelogo-1920-1920x1080-199a4b893ba3.jpg)">
+            </div>
+            <div class="title">Party Royale</div>
+          </div>
+        </div>
+      </div>
+      <div class="gridrow">
+        <div class="rowscroller">
+          <div class="modecard">
+            <div class="image" style="--image: url(https://cdn2.unrealengine.com/fnjn-starwars-discovertile-1920-1920x1080-34a2b66a91c2.jpg)">
+            </div>
+            <div class="title">LEGO Fortnite</div>
+          </div>
+          <div class="modecard">
+            <div class="image" style="--image: url(https://cdn2.unrealengine.com/rocketracing-launchtile-1920x1080-4c78a6359538.jpg)">
+            </div>
+            <div class="title">Rocket Racing</div>
+          </div>
+          <div class="modecard">
+            <div class="image" style="--image: url(https://cdn2.unrealengine.com/en-fnsp-03-playlisttile-mainstage-1920x1080-1920x1080-2824cf536cf4.jpg)">
+            </div>
+            <div class="title">Festival Main Stage</div>
+          </div>
+          <div class="modecard">
+            <div class="image" style="--image: url(https://cdn2.unrealengine.com/festivaljamstagev2-1920-1920x1080-07e8c50998df.jpg)">
+            </div>
+            <div class="title">Festival Jam Stage</div>
+          </div>
+          <div class="modecard">
+            <div class="image" style="--image: url(https://cdn2.unrealengine.com/stw-1920-1920x1080-5a049ecca449.jpg)">
+            </div>
+            <div class="title">Save The World</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
